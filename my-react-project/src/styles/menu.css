@@ -1,0 +1,85 @@
+/* =======================
+   MENU HEADER
+======================= */
+.menu-header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: var(--blush);
+}
+
+.menu-header h2 {
+    font-size: 32px;
+    color: var(--black);
+}
+
+.menu-header p {
+    color: var(--copper);
+    margin-top: 8px;
+}
+
+/* =======================
+   MENU SECTION
+======================= */
+.menu-section {
+    padding: 50px 30px;
+}
+
+/* =======================
+   MENU GRID
+======================= */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* =======================
+   MENU CARD
+======================= */
+.menu-card {
+    background-color: var(--vanilla);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+}
+
+.menu-card h4 {
+    margin-bottom: 10px;
+    color: var(--black);
+}
+
+.menu-type {
+    font-size: 13px;
+    margin-bottom: 8px;
+    color: var(--green);
+}
+
+.menu-price {
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: var(--copper);
+}
+
+.menu-card button {
+    width: 100%;
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+@media (max-width: 1024px) {
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+}

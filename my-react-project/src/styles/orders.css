@@ -1,0 +1,64 @@
+/* =======================
+   ORDERS HEADER
+======================= */
+.orders-header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: var(--blush);
+}
+
+.orders-header h2 {
+    font-size: 32px;
+    color: var(--black);
+}
+
+.orders-header p {
+    color: var(--copper);
+    margin-top: 8px;
+}
+
+/* =======================
+   ORDERS SECTION
+======================= */
+.orders-section {
+    padding: 50px 30px;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* =======================
+   ORDER CARD
+======================= */
+.order-card {
+    background-color: var(--vanilla);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.1);
+}
+
+.order-card h4 {
+    margin-bottom: 8px;
+    color: var(--black);
+}
+
+.order-meta {
+    font-size: 14px;
+    color: var(--green);
+    margin-bottom: 10px;
+}
+
+.order-items {
+    margin-top: 10px;
+}
+
+.order-items li {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.order-status {
+    margin-top: 15px;
+    font-weight: bold;
+    color: var(--copper);
+}

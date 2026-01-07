@@ -1,0 +1,76 @@
+/* =======================
+   CART HEADER
+======================= */
+.cart-header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: var(--blush);
+}
+
+.cart-header h2 {
+    font-size: 32px;
+    color: var(--black);
+}
+
+.cart-header p {
+    color: var(--copper);
+    margin-top: 8px;
+}
+
+/* =======================
+   CART SECTION
+======================= */
+.cart-section {
+    padding: 50px 30px;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* =======================
+   CART ITEM
+======================= */
+.cart-item {
+    background-color: var(--vanilla);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart-item-info h4 {
+    margin-bottom: 5px;
+}
+
+.cart-item-info p {
+    font-size: 14px;
+    color: var(--green);
+}
+
+/* =======================
+   QUANTITY CONTROLS
+======================= */
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.quantity-controls button {
+    padding: 6px 12px;
+    font-size: 14px;
+}
+
+/* =======================
+   CART TOTAL
+======================= */
+.cart-total {
+    text-align: right;
+    margin-top: 30px;
+}
+
+.cart-total h3 {
+    margin-bottom: 15px;
+}

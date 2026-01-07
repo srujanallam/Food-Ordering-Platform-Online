@@ -1,0 +1,136 @@
+/* =======================
+   COLOR PALETTE VARIABLES
+======================= */
+:root {
+    --black: #292421;
+    --copper: #A75F37;
+    --pink: #CA8E82;
+    --tan: #D9B99F;
+    --blush: #F2D6CE;
+    --vanilla: #F2E7DD;
+    --green: #7A958F;
+    --mint: #BAE0DA;
+    --white: #ffffff;
+}
+
+/* =======================
+   GLOBAL RESET
+======================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* =======================
+   BODY
+======================= */
+body {
+    background-color: var(--vanilla);
+    color: var(--black);
+    line-height: 1.6;
+}
+
+/* =======================
+   NAVBAR
+======================= */
+.navbar {
+    background-color: var(--black);
+    color: var(--white);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--tan);
+}
+
+.navbar nav a {
+    color: var(--white);
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.navbar nav a:hover {
+    color: var(--mint);
+}
+
+/* =======================
+   BUTTONS
+======================= */
+button {
+    background-color: var(--copper);
+    color: var(--white);
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: var(--black);
+}
+
+/* =======================
+   SECTIONS
+======================= */
+section {
+    padding: 50px 30px;
+}
+
+/* =======================
+   HEADINGS
+======================= */
+h1, h2, h3, h4 {
+    margin-bottom: 15px;
+}
+
+/* =======================
+   FOOTER
+======================= */
+.footer {
+    background-color: var(--black);
+    color: var(--white);
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* =======================
+   CARDS (Reusable)
+======================= */
+.card {
+    background-color: var(--blush);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* =======================
+   LINKS
+======================= */
+a {
+    text-decoration: none;
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar nav {
+        margin-top: 10px;
+    }
+}

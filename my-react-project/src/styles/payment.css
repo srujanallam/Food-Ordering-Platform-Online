@@ -1,0 +1,70 @@
+/* =======================
+   PAYMENT HEADER
+======================= */
+.payment-header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: var(--blush);
+}
+
+.payment-header h2 {
+    font-size: 32px;
+    color: var(--black);
+}
+
+.payment-header p {
+    color: var(--copper);
+    margin-top: 8px;
+}
+
+/* =======================
+   PAYMENT SECTION
+======================= */
+.payment-section {
+    padding: 50px 30px;
+    display: flex;
+    justify-content: center;
+}
+
+/* =======================
+   PAYMENT CARD
+======================= */
+.payment-card {
+    background-color: var(--vanilla);
+    padding: 30px;
+    border-radius: 12px;
+    width: 400px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.payment-card h3 {
+    margin-bottom: 25px;
+    color: var(--black);
+}
+
+/* =======================
+   PAYMENT OPTIONS
+======================= */
+.payment-options label {
+    display: block;
+    margin-bottom: 15px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* =======================
+   BUTTON
+======================= */
+.payment-card button {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+@media (max-width: 500px) {
+    .payment-card {
+        width: 100%;
+    }
+}

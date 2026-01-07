@@ -1,0 +1,96 @@
+/* =======================
+   PAGE TITLE
+======================= */
+.page-title {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: var(--blush);
+}
+
+.page-title h2 {
+    font-size: 32px;
+    color: var(--black);
+}
+
+.page-title p {
+    color: var(--copper);
+    margin-top: 10px;
+}
+
+/* =======================
+   RESTAURANT SECTION
+======================= */
+.restaurant-section {
+    padding: 50px 30px;
+}
+
+/* =======================
+   RESTAURANT GRID
+======================= */
+.restaurant-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* =======================
+   RESTAURANT CARD
+======================= */
+.restaurant-card {
+    background-color: var(--vanilla);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.restaurant-card:hover {
+    transform: translateY(-10px);
+}
+
+.restaurant-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.restaurant-info {
+    padding: 20px;
+}
+
+.restaurant-info h3 {
+    color: var(--black);
+    margin-bottom: 8px;
+}
+
+.restaurant-info p {
+    font-size: 14px;
+    color: var(--green);
+    margin-bottom: 6px;
+}
+
+.restaurant-info span {
+    display: block;
+    margin-bottom: 15px;
+    font-size: 13px;
+    color: var(--copper);
+}
+
+.restaurant-info button {
+    width: 100%;
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+@media (max-width: 1024px) {
+    .restaurant-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .restaurant-grid {
+        grid-template-columns: 1fr;
+    }
+}

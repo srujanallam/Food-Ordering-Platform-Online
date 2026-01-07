@@ -1,0 +1,111 @@
+/* =======================
+   HERO SECTION
+======================= */
+.hero {
+    background: linear-gradient(
+        rgba(41, 36, 33, 0.85),
+        rgba(41, 36, 33, 0.85)
+    ),
+    .hero {
+  background: linear-gradient(135deg, #1f2933, #111827);
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+    background-size: cover;
+    background-position: center;
+    color: var(--white);
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 700px;
+    padding: 20px;
+}
+
+.hero h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+    color: var(--tan);
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: var(--blush);
+}
+
+/* =======================
+   FEATURES SECTION
+======================= */
+.features {
+    background-color: var(--vanilla);
+    text-align: center;
+}
+
+.features h3 {
+    font-size: 28px;
+    margin-bottom: 40px;
+    color: var(--black);
+}
+
+/* =======================
+   FEATURE CARDS GRID
+======================= */
+.feature-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background-color: var(--blush);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.feature-card h4 {
+    color: var(--copper);
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    color: var(--black);
+    font-size: 15px;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+}
+
+/* =======================
+   RESPONSIVE DESIGN
+======================= */
+@media (max-width: 1024px) {
+    .feature-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .feature-container {
+        grid-template-columns: 1fr;
+    }
+}
